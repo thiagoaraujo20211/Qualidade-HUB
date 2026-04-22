@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filiais - Design Lab</title>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="lab-nav">
+      <div class="lab-brand"><div class="lab-logo">HQ</div><div class="lab-title">Gestao</div></div>
+      <nav class="lab-nav-links">
+        <a class="lab-nav-link" href="dashboard.html">📊 Dashboard</a>
+        <a class="lab-nav-link active" href="desempenho-filiais.html">📈 Desempenho</a>
+        <a class="lab-nav-link" href="#">✅ Qualidade</a>
+        <a class="lab-nav-link" href="#">📝 Gestao</a>
+        <a class="lab-nav-link" href="#">👥 Operacional</a>
+      </nav>
+      <div class="lab-nav-actions">🔔 🌙</div>
+    </header>
+
+    <main class="lab-page stack">
+      <div class="lab-note">
+        <strong>Filiais isolado.</strong>
+        Traz a lista de filiais e, na mesma pagina, um detalhe de filial aberto para refinar os dois estados.
+      </div>
+
+      <section class="filter-bar">
+        <div class="filter-field" style="flex:1;min-width:240px;"><label class="filter-label">Busca</label><input class="control" value="" placeholder="Nome ou conta"></div>
+        <div class="filter-field"><label class="filter-label">Status</label><select class="control"><option>Todos</option><option>Ativas</option><option>Inativas</option></select></div>
+        <button class="btn btn-primary">+ Nova Filial</button>
+      </section>
+
+      <section class="grid-3">
+        <article class="panel">
+          <div class="panel-body">
+            <div style="display:flex;justify-content:space-between;gap:12px;">
+              <div><strong>Assis</strong><div class="panel-subtitle">Conta 2593800</div></div>
+              <span class="badge badge-green">Ativa</span>
+            </div>
+            <div style="margin-top:14px;"><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Vendas</span> <span class="badge badge-gray">Pos-vendas</span></div>
+            <div style="display:flex;gap:8px;margin-top:18px;"><button class="btn btn-secondary" style="flex:1;">Ver →</button><button class="btn btn-ghost">✏</button><button class="btn btn-ghost">🗑</button></div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-body">
+            <div style="display:flex;justify-content:space-between;gap:12px;">
+              <div><strong>Cascavel</strong><div class="panel-subtitle">Conta 2607300</div></div>
+              <span class="badge badge-green">Ativa</span>
+            </div>
+            <div style="margin-top:14px;"><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Vendas</span></div>
+            <div style="display:flex;gap:8px;margin-top:18px;"><button class="btn btn-secondary" style="flex:1;">Ver →</button><button class="btn btn-ghost">✏</button><button class="btn btn-ghost">🗑</button></div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-body">
+            <div style="display:flex;justify-content:space-between;gap:12px;">
+              <div><strong>Sao Miguel do Oeste</strong><div class="panel-subtitle">Conta 2A00890</div></div>
+              <span class="badge badge-green">Ativa</span>
+            </div>
+            <div style="margin-top:14px;"><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Pos-vendas</span></div>
+            <div style="display:flex;gap:8px;margin-top:18px;"><button class="btn btn-secondary" style="flex:1;">Ver →</button><button class="btn btn-ghost">✏</button><button class="btn btn-ghost">🗑</button></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="stack">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <button class="btn btn-ghost">← Voltar</button>
+          <h1 style="flex:1;margin:0;font-size:1.25rem;">Cascavel</h1>
+          <span class="badge badge-green">Ativa</span>
+        </div>
+
+        <section class="grid-4">
+          <article class="kpi-card"><div><div class="kpi-label">Pontos no filtro</div><div class="kpi-row"><div class="kpi-value">72</div></div><span class="badge badge-bronze">Bronze</span></div></article>
+          <article class="kpi-card"><div><div class="kpi-label">Indicadores</div><div class="kpi-row"><div class="kpi-value">26</div></div><div class="kpi-sub">ativos no contexto</div></div></article>
+          <article class="kpi-card alert"><div><div class="kpi-label">Alertas</div><div class="kpi-row"><div class="kpi-value">11</div></div><div class="kpi-sub">ativos</div></div></article>
+          <article class="kpi-card"><div><div class="kpi-label">Contatos</div><div class="kpi-row"><div class="kpi-value">4</div></div><div class="kpi-sub">ativos</div></div></article>
+        </section>
+
+        <section class="grid-2">
+          <article class="panel">
+            <div class="panel-header"><h2 class="panel-title">Dados da Filial</h2></div>
+            <div class="panel-body">
+              <table><tbody><tr><td>Conta</td><td><strong>2607300</strong></td></tr><tr><td>Segmentos</td><td><span class="badge badge-blue">Caminhoes</span></td></tr><tr><td>Setores</td><td>Vendas, Pos-vendas</td></tr><tr><td>Criada em</td><td>01/01/2026</td></tr></tbody></table>
+            </div>
+          </article>
+          <article class="panel">
+            <div class="panel-header"><h2 class="panel-title">Observacoes</h2></div>
+            <div class="panel-body"><textarea class="notes" style="margin-top:0;">Revisar contato principal da filial.</textarea></div>
+          </article>
+        </section>
+
+        <section class="filter-bar">
+          <div class="filter-field"><label class="filter-label">Segmento</label><div class="pill-group"><span class="pill active">Todos</span><span class="pill">Caminhoes</span></div></div>
+          <div class="filter-field"><label class="filter-label">Setor</label><div class="pill-group"><span class="pill active">Todos</span><span class="pill">Vendas</span><span class="pill">Pos-vendas</span></div></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header"><div><h2 class="panel-title">Indicadores da Filial</h2><div class="panel-subtitle">Resultado atual, meta, faixas e pontuacao</div></div></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Indicador</th><th>Contexto</th><th>Resultado</th><th>Meta</th><th>Faixas</th><th>Faixa Atual</th><th>Pts</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><strong>Indice de Aceite de Atendimento - S24H</strong><div class="panel-subtitle">Mar/2026</div></td><td><span class="badge badge-blue">Caminhoes</span><div class="panel-subtitle">Vendas</div></td><td><strong>100</strong> %</td><td>93 %</td><td><span class="badge badge-green">>=93</span> <span class="badge badge-yellow">>=88</span> <span class="badge badge-red">abaixo de 78</span></td><td><span class="badge badge-green">Meta</span></td><td><strong>8 pts</strong></td><td><button class="btn btn-ghost">Editar</button></td></tr>
+                <tr><td><strong>Acordo de Metas de Treinamento - Vendas</strong><div class="panel-subtitle">Mar/2026</div></td><td><span class="badge badge-blue">Caminhoes</span><div class="panel-subtitle">Vendas</div></td><td><strong>9,09</strong> %</td><td>100 %</td><td><span class="badge badge-green">>=100</span> <span class="badge badge-yellow">>=95</span> <span class="badge badge-red">abaixo de 85</span></td><td><span class="badge badge-red">Nao pontua</span></td><td><strong>0 pts</strong></td><td><button class="btn btn-ghost">Editar</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="grid-2">
+          <article class="panel"><div class="panel-header"><h2 class="panel-title">Contatos (4)</h2></div><div class="panel-body grid-2"><div class="list-card"><strong>Maria Souza</strong><div class="list-meta">Gerente · Vendas</div><div>(45) 99999-0000</div></div><div class="list-card"><strong>Joao Lima</strong><div class="list-meta">Coordenador · Pos-vendas</div><div>(45) 98888-0000</div></div></div></article>
+          <article class="panel"><div class="panel-header"><h2 class="panel-title">Alertas Ativos (11)</h2></div><div class="panel-body alert-list"><div class="alert-item"><div><div class="alert-title">Acordo de treinamento: valor inconsistente</div><div class="alert-meta">Mar/2026 · valor 9,09 %</div></div></div></div></article>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

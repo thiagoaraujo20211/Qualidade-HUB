@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Design Lab</title>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="lab-nav">
+      <div class="lab-brand">
+        <div class="lab-logo">HQ</div>
+        <div class="lab-brand-block">
+          <div class="lab-title">Gestao</div>
+          <div class="lab-subtitle">Hub da Qualidade</div>
+        </div>
+      </div>
+
+      <nav class="lab-nav-links" aria-label="Principal">
+        <a class="lab-nav-link active" href="dashboard.html">📊 Dashboard</a>
+        <a class="lab-nav-link" href="desempenho-indicadores.html">📈 Desempenho</a>
+        <a class="lab-nav-link" href="#">✅ Qualidade</a>
+        <a class="lab-nav-link" href="#">📝 Gestao</a>
+        <a class="lab-nav-link" href="#">👥 Operacional</a>
+      </nav>
+
+      <div class="lab-nav-actions" aria-label="Acoes da barra superior">
+        <button class="nav-action-btn" type="button" aria-label="Notificacoes">🔔</button>
+        <button class="nav-action-btn" type="button" aria-label="Tema">🌙</button>
+      </div>
+    </header>
+
+    <main class="lab-page stack">
+      <div class="lab-note">
+        <div>
+          <strong>Dashboard isolada.</strong>
+          Preserve: cards KPI, alertas clicaveis, atalhos, anotacoes e tabela por filial.
+        </div>
+      </div>
+
+      <section class="dashboard-headerbar">
+        <div class="dashboard-hero-copy">
+          <div class="dashboard-section-eyebrow">Painel central</div>
+          <h1 class="dashboard-page-title">Visao Operacional</h1>
+          <div class="dashboard-page-subtitle">Resumo rapido da operacao, ocorrencias recentes e leitura consolidada por filial.</div>
+          <div class="dashboard-header-meta">
+            <span class="dashboard-meta-pill">Atualizado no contexto atual</span>
+            <span class="dashboard-meta-pill">17 filiais monitoradas</span>
+          </div>
+        </div>
+        <aside class="dashboard-focus-card" aria-label="Leitura de foco do painel">
+          <div class="dashboard-focus-label">Foco do momento</div>
+          <div class="dashboard-focus-title">Alertas operacionais em alta</div>
+          <div class="dashboard-focus-text">232 ocorrencias mapeadas no recorte atual, com 77 alertas criticos exigindo leitura prioritaria.</div>
+        </aside>
+      </section>
+
+      <section class="grid-4">
+        <article class="kpi-card">
+          <div class="kpi-main">
+            <div class="kpi-topline">
+              <div class="kpi-label">Filiais Ativas</div>
+              <span class="kpi-state state-neutral">Monitoramento</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-value">17</div>
+              <span class="trend flat">Estavel</span>
+            </div>
+            <div class="kpi-sub">Base atual acompanhada no painel</div>
+          </div>
+          <div class="kpi-icon">🏢</div>
+          <div class="kpi-footer">Base ativa em acompanhamento</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-main">
+            <div class="kpi-topline">
+              <div class="kpi-label">Indicadores</div>
+              <span class="kpi-state state-good">Crescimento</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-value">49</div>
+              <span class="trend good">↑ 3</span>
+            </div>
+            <div class="kpi-sub">431 lancamentos totais</div>
+          </div>
+          <div class="kpi-icon">📊</div>
+          <div class="kpi-footer">Volume consolidado no painel</div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-main">
+            <div class="kpi-topline">
+              <div class="kpi-label">Planos Abertos</div>
+              <span class="kpi-state state-good">Controlado</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-value">0</div>
+              <span class="trend good">0/0</span>
+            </div>
+            <div class="kpi-sub">Nenhum plano pendente no recorte atual</div>
+          </div>
+          <div class="kpi-icon">📝</div>
+          <div class="kpi-footer">Sem acao corretiva em aberto</div>
+        </article>
+
+        <article class="kpi-card alert">
+          <div class="kpi-main">
+            <div class="kpi-topline">
+              <div class="kpi-label">Alertas Operacionais</div>
+              <span class="kpi-state state-danger">Prioridade alta</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-value">232</div>
+              <span class="trend bad">↑ 45</span>
+            </div>
+            <div class="kpi-sub">77 alertas criticos</div>
+          </div>
+          <div class="kpi-icon">🔔</div>
+          <div class="kpi-footer">Concentracao de desvios operacionais</div>
+        </article>
+      </section>
+
+      <section class="grid-2" style="grid-template-columns:minmax(0,1.8fr) minmax(340px,1fr);">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Alertas Recentes</h2>
+              <div class="panel-subtitle">Baseado em 232 alerta(s) operacional(is)</div>
+            </div>
+            <div class="panel-header-actions">
+              <div class="dashboard-highlight">3 itens mais recentes</div>
+              <a class="link" href="#">Ver alertas salvos →</a>
+            </div>
+          </div>
+
+          <div class="panel-body alert-list">
+            <div class="alert-toolbar"><span class="alert-toolbar-item">Prioridade por severidade</span><span class="alert-toolbar-item">Leitura mais recente primeiro</span></div>
+            <a class="alert-item critical" href="#">
+              <div class="alert-main">
+                <div class="alert-head">
+                  <span class="alert-priority alert-priority-critical">Critico</span>
+                  <span class="alert-context">Catalao · Mar/2026</span>
+                </div>
+                <div class="alert-title">Acordo de Treinamento P&amp;S: valor inconsistente</div>
+                <div class="alert-meta">
+                  <span>📍 Filial: Catalao</span>
+                  <span>📅 Mes: Mar/2026</span>
+                  <span>Valor: 2,5 %</span>
+                </div>
+              </div>
+              <div class="alert-side"><span class="badge badge-red">Novo</span><span class="alert-arrow">→</span></div>
+            </a>
+
+            <a class="alert-item critical" href="#">
+              <div class="alert-main">
+                <div class="alert-head">
+                  <span class="alert-priority alert-priority-critical">Critico</span>
+                  <span class="alert-context">Videira · Mar/2026</span>
+                </div>
+                <div class="alert-title">Penetracao Potencial (PSP) de Servicos: percentual acima de 100%</div>
+                <div class="alert-meta">
+                  <span>📍 Filial: Videira</span>
+                  <span>📅 Mes: Mar/2026</span>
+                  <span>Valor: 100,8 %</span>
+                </div>
+              </div>
+              <div class="alert-side"><span class="badge badge-red">Novo</span><span class="alert-arrow">→</span></div>
+            </a>
+
+            <a class="alert-item warning" href="#">
+              <div class="alert-main">
+                <div class="alert-head">
+                  <span class="alert-priority alert-priority-warning">Atencao</span>
+                  <span class="alert-context">Assis · 18/04/2026</span>
+                </div>
+                <div class="alert-title">Plano proximo do vencimento</div>
+                <div class="alert-meta">
+                  <span>📍 Filial: Assis</span>
+                  <span>Prazo: 18/04/2026</span>
+                  <span>Plano de acao comercial</span>
+                </div>
+              </div>
+              <div class="alert-side"><span class="badge badge-yellow">Atencao</span><span class="alert-arrow">→</span></div>
+            </a>
+          </div>
+        </article>
+
+        <aside class="panel">
+          <div class="panel-header compact">
+            <div>
+              <h2 class="panel-title">Acoes Rapidas</h2>
+              <div class="panel-subtitle">Acesso direto aos modulos mais usados</div>
+            </div>
+          </div>
+
+          <div class="panel-body">
+            <div class="quick-toolbar"><span class="quick-toolbar-item">Acesso prioritario</span><span class="quick-toolbar-item">Fluxos frequentes</span></div>
+            <div class="quick-grid">
+              <a href="#" class="quick-link quick-link-primary"><span class="quick-icon">📊</span><span class="quick-copy"><strong>Indicadores</strong><small>Analise e acompanhamento</small></span></a>
+              <a href="#" class="quick-link quick-link-primary"><span class="quick-icon">🏢</span><span class="quick-copy"><strong>Filiais</strong><small>Visao por unidade</small></span></a>
+              <a href="#" class="quick-link"><span class="quick-icon">🔲</span><span class="quick-copy"><strong>Matriz</strong><small>Leitura consolidada</small></span></a>
+              <a href="#" class="quick-link"><span class="quick-icon">📝</span><span class="quick-copy"><strong>Planos</strong><small>Acompanhamento de acoes</small></span></a>
+              <a href="#" class="quick-link"><span class="quick-icon">📅</span><span class="quick-copy"><strong>Reuniao</strong><small>Registro e cronograma</small></span></a>
+              <a href="#" class="quick-link"><span class="quick-icon">⬆</span><span class="quick-copy"><strong>Importar</strong><small>Entrada de arquivos</small></span></a>
+            </div>
+
+            <div class="notes-wrap">
+              <div class="notes-label">
+                <span>Anotacoes rapidas</span>
+                <span>Rascunho</span>
+              </div>
+              <textarea class="notes" placeholder="Digite suas anotacoes rapidas aqui..."></textarea>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Visao Geral por Filial</h2>
+            <div class="panel-subtitle">Leitura consolidada para acompanhamento rapido por unidade</div>
+          </div>
+          <div class="panel-header-actions">
+            <div class="table-section-meta">4 filiais em destaque</div>
+            <a class="link" href="#">Ver todos os indicadores →</a>
+          </div>
+        </div>
+
+        <div class="table-toolbar"><span class="table-toolbar-item">Comparativo rapido entre unidades</span><span class="table-toolbar-item">Maior carga de alertas em destaque visual</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Filial</th>
+                <th>Lancamentos</th>
+                <th>Metas Atingidas</th>
+                <th>Alertas</th>
+                <th>Planos Abertos</th>
+                <th>Acao</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="filial-cell">
+                    <strong>Assis</strong>
+                    <span class="filial-sub">Leitura operacional</span>
+                  </div>
+                </td>
+                <td><span class="table-metric">26</span></td>
+                <td>
+                  <div class="progress-cell">
+                    <div class="progress-track"><div class="progress-fill" style="width:50%"></div></div>
+                    <span>13/26 (50%)</span>
+                  </div>
+                </td>
+                <td><div class="table-alert-cell"><span class="badge badge-red">14</span><span class="table-alert-note">Critico</span></div></td>
+                <td><span class="table-status table-status-empty">—</span></td>
+                <td><a class="link" href="#">Ver →</a></td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="filial-cell">
+                    <strong>Aracatuba</strong>
+                    <span class="filial-sub">Leitura operacional</span>
+                  </div>
+                </td>
+                <td><span class="table-metric">26</span></td>
+                <td>
+                  <div class="progress-cell">
+                    <div class="progress-track"><div class="progress-fill" style="width:58%"></div></div>
+                    <span>15/26 (58%)</span>
+                  </div>
+                </td>
+                <td><div class="table-alert-cell"><span class="badge badge-red">15</span><span class="table-alert-note">Critico</span></div></td>
+                <td><span class="table-status table-status-empty">—</span></td>
+                <td><a class="link" href="#">Ver →</a></td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="filial-cell">
+                    <strong>Cambe</strong>
+                    <span class="filial-sub">Leitura operacional</span>
+                  </div>
+                </td>
+                <td><span class="table-metric">25</span></td>
+                <td>
+                  <div class="progress-cell">
+                    <div class="progress-track"><div class="progress-fill" style="width:60%"></div></div>
+                    <span>15/25 (60%)</span>
+                  </div>
+                </td>
+                <td><div class="table-alert-cell"><span class="badge badge-red">14</span><span class="table-alert-note">Critico</span></div></td>
+                <td><span class="table-status table-status-empty">—</span></td>
+                <td><a class="link" href="#">Ver →</a></td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="filial-cell">
+                    <strong>Cascavel</strong>
+                    <span class="filial-sub">Leitura operacional</span>
+                  </div>
+                </td>
+                <td><span class="table-metric">27</span></td>
+                <td>
+                  <div class="progress-cell">
+                    <div class="progress-track"><div class="progress-fill" style="width:63%"></div></div>
+                    <span>17/27 (63%)</span>
+                  </div>
+                </td>
+                <td><div class="table-alert-cell"><span class="badge badge-red">11</span><span class="table-alert-note">Ativo</span></div></td>
+                <td><span class="table-status table-status-open">2 abertos</span></td>
+                <td><a class="link" href="#">Ver →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

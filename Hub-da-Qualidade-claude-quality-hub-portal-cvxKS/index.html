@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub da Qualidade</title>
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR HORIZONTAL -->
+<header id="navbar">
+  <div class="navbar-inner">
+
+    <!-- Logo / Nome -->
+    <div class="navbar-brand">
+      <div class="navbar-logo">HQ</div>
+      <span class="navbar-title" id="navbar-empresa">Hub da Qualidade</span>
+    </div>
+
+    <!-- Nav desktop (grupos colapsáveis) -->
+    <nav class="navbar-nav" id="navbar-nav">
+
+      <!-- Visão Geral -->
+      <div class="nav-group">
+        <a href="#/" class="nav-link" data-route="">📊 Dashboard</a>
+      </div>
+
+      <!-- Desempenho -->
+      <div class="nav-group has-dropdown">
+        <button class="nav-link nav-dropdown-trigger" data-group="desempenho">
+          📊 Desempenho <span class="nav-chevron">▾</span>
+        </button>
+        <div class="nav-dropdown" id="dropdown-desempenho">
+          <a href="#/indicadores"    class="nav-dropdown-item" data-route="indicadores">📊 Indicadores</a>
+          <a href="#/filiais"        class="nav-dropdown-item" data-route="filiais">🏢 Filiais</a>
+          <a href="#/matriz"         class="nav-dropdown-item" data-route="matriz">🔲 Matriz Geral</a>
+          <a href="#/classificacoes" class="nav-dropdown-item" data-route="classificacoes">🏆 Classificações</a>
+        </div>
+      </div>
+
+      <!-- Qualidade -->
+      <div class="nav-group has-dropdown">
+        <button class="nav-link nav-dropdown-trigger" data-group="qualidade">
+          ✅ Qualidade <span class="nav-chevron">▾</span>
+        </button>
+        <div class="nav-dropdown" id="dropdown-qualidade">
+          <a href="#/mgp"         class="nav-dropdown-item" data-route="mgp">📋 MGP</a>
+          <a href="#/padroes"     class="nav-dropdown-item" data-route="padroes">✅ Padrões</a>
+          <a href="#/conferencia" class="nav-dropdown-item" data-route="conferencia">🔎 Conferência</a>
+          <a href="#/auditorias"  class="nav-dropdown-item" data-route="auditorias">🔍 Auditorias</a>
+        </div>
+      </div>
+
+      <!-- Gestão -->
+      <div class="nav-group has-dropdown">
+        <button class="nav-link nav-dropdown-trigger" data-group="gestao">
+          📝 Gestão <span class="nav-chevron">▾</span>
+        </button>
+        <div class="nav-dropdown" id="dropdown-gestao">
+          <a href="#/planos"  class="nav-dropdown-item" data-route="planos">📝 Planos de Ação</a>
+          <a href="#/monitoramento-semanal" class="nav-dropdown-item" data-route="monitoramento-semanal">📈 Acompanhamentos</a>
+          <a href="#/reuniao" class="nav-dropdown-item" data-route="reuniao">🗓 Reuniões</a>
+        </div>
+      </div>
+
+      <!-- Operacional -->
+      <div class="nav-group has-dropdown">
+        <button class="nav-link nav-dropdown-trigger" data-group="operacional">
+          👥 Operacional <span class="nav-chevron">▾</span>
+        </button>
+        <div class="nav-dropdown" id="dropdown-operacional">
+          <a href="#/lancamentos"   class="nav-dropdown-item" data-route="lancamentos">📋 Lançamentos</a>
+          <a href="#/contatos"      class="nav-dropdown-item" data-route="contatos">👥 Contatos</a>
+          <a href="#/importacoes"   class="nav-dropdown-item" data-route="importacoes">⬆ Importações</a>
+          <a href="#/configuracoes" class="nav-dropdown-item" data-route="configuracoes">⚙ Configurações</a>
+        </div>
+      </div>
+
+    </nav>
+
+    <!-- Direita: alertas + tema + mobile menu -->
+    <div class="navbar-right">
+      <a href="#/alertas" class="navbar-icon-btn" data-route="alertas" title="Alertas">
+        🔔
+        <span id="badge-alertas" class="nav-badge hidden">0</span>
+      </a>
+      <button id="btn-theme" class="navbar-icon-btn" title="Alternar tema">🌙</button>
+      <button id="btn-mobile-menu" class="navbar-icon-btn navbar-hamburger" title="Menu">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<!-- MOBILE DRAWER -->
+<div id="mobile-overlay" class="mobile-overlay"></div>
+<nav id="mobile-drawer" class="mobile-drawer">
+  <div class="mobile-drawer-header">
+    <span class="navbar-title">Hub da Qualidade</span>
+    <button id="btn-mobile-close" class="navbar-icon-btn">✕</button>
+  </div>
+  <div class="mobile-drawer-body">
+    <a href="#/"              class="mobile-nav-item" data-route="">📊 Dashboard</a>
+    <div class="mobile-nav-section">Desempenho</div>
+    <a href="#/indicadores"   class="mobile-nav-item" data-route="indicadores">📊 Indicadores</a>
+    <a href="#/filiais"       class="mobile-nav-item" data-route="filiais">🏢 Filiais</a>
+    <a href="#/matriz"        class="mobile-nav-item" data-route="matriz">🔲 Matriz Geral</a>
+    <a href="#/classificacoes"class="mobile-nav-item" data-route="classificacoes">🏆 Classificações</a>
+    <div class="mobile-nav-section">Qualidade</div>
+    <a href="#/mgp"           class="mobile-nav-item" data-route="mgp">📋 MGP</a>
+    <a href="#/padroes"       class="mobile-nav-item" data-route="padroes">✅ Padrões</a>
+    <a href="#/conferencia"   class="mobile-nav-item" data-route="conferencia">🔎 Conferência</a>
+    <a href="#/auditorias"    class="mobile-nav-item" data-route="auditorias">🔍 Auditorias</a>
+    <div class="mobile-nav-section">Gestão</div>
+    <a href="#/planos"        class="mobile-nav-item" data-route="planos">📝 Planos de Ação</a>
+    <a href="#/monitoramento-semanal" class="mobile-nav-item" data-route="monitoramento-semanal">📈 Acompanhamentos</a>
+    <a href="#/reuniao"       class="mobile-nav-item" data-route="reuniao">🗓 Reuniões</a>
+    <div class="mobile-nav-section">Operacional</div>
+    <a href="#/lancamentos"   class="mobile-nav-item" data-route="lancamentos">📋 Lançamentos</a>
+    <a href="#/contatos"      class="mobile-nav-item" data-route="contatos">👥 Contatos</a>
+    <a href="#/alertas"       class="mobile-nav-item" data-route="alertas">🔔 Alertas</a>
+    <a href="#/importacoes"   class="mobile-nav-item" data-route="importacoes">⬆ Importações</a>
+    <a href="#/configuracoes" class="mobile-nav-item" data-route="configuracoes">⚙ Configurações</a>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<div id="main-wrapper">
+  <main id="app"></main>
+</div>
+
+<!-- TOAST -->
+<div id="toast-container"></div>
+
+<!-- FLUID MENU — Ações Rápidas Flutuantes -->
+<div id="fluid-menu" class="fluid-menu" data-expanded="false">
+  <div class="fluid-menu-item fluid-menu-trigger" id="fluid-menu-trigger" title="Ações rápidas">
+    <span class="fluid-icon fluid-icon-menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="4" y1="6" x2="20" y2="6"/>
+        <line x1="4" y1="12" x2="20" y2="12"/>
+        <line x1="4" y1="18" x2="20" y2="18"/>
+      </svg>
+    </span>
+    <span class="fluid-icon fluid-icon-close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </span>
+    <span id="fluid-badge-alertas" class="nav-badge hidden">0</span>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="modal-overlay" class="modal-overlay hidden">
+  <div id="modal-box" class="modal-box">
+    <div class="modal-header">
+      <h2 id="modal-title" class="modal-title"></h2>
+      <button id="modal-close" class="modal-close">✕</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+    <div id="modal-footer" class="modal-footer hidden"></div>
+  </div>
+</div>
+
+<!-- SCRIPTS — ordem importa: utilitários antes das páginas, app por último -->
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/data.js"></script>
+<script src="js/router.js"></script>
+<script src="js/pages/dashboard.js"></script>
+<script src="js/pages/alertas.js"></script>
+<script src="js/pages/filiais.js"></script>
+<script src="js/pages/indicadores.js"></script>
+<script src="js/pages/matriz.js"></script>
+<script src="js/pages/classificacoes.js"></script>
+<script src="js/pages/mgp.js"></script>
+<script src="js/pages/padroes.js"></script>
+<script src="js/pages/planos.js"></script>
+<script src="js/pages/monitoramento-semanal.js"></script>
+<script src="js/pages/contatos.js"></script>
+<script src="js/pages/reuniao.js"></script>
+<script src="js/pages/auditorias.js"></script>
+<script src="js/pages/conferencia.js"></script>
+<script src="js/pages/lancamentos.js"></script>
+<script src="js/pages/importacoes.js"></script>
+<script src="js/pages/configuracoes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classificacoes - Design Lab</title>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="lab-nav">
+      <div class="lab-brand">
+        <div class="lab-logo">HQ</div>
+        <div class="lab-brand-block">
+          <div class="lab-title">Gestao</div>
+          <div class="lab-subtitle">Hub da Qualidade</div>
+        </div>
+      </div>
+      <nav class="lab-nav-links">
+        <a class="lab-nav-link" href="dashboard.html">📊 Dashboard</a>
+        <a class="lab-nav-link active" href="classificacoes.html">📈 Desempenho</a>
+        <a class="lab-nav-link" href="#">✅ Qualidade</a>
+        <a class="lab-nav-link" href="#">📝 Gestao</a>
+        <a class="lab-nav-link" href="#">👥 Operacional</a>
+      </nav>
+      <div class="lab-nav-actions" aria-label="Acoes da barra superior">
+        <button class="nav-action-btn" type="button" aria-label="Notificacoes">🔔</button>
+        <button class="nav-action-btn" type="button" aria-label="Tema">🌙</button>
+      </div>
+    </header>
+
+    <main class="lab-page stack">
+      <section class="classification-hero panel">
+        <div class="classification-hero-main">
+          <div class="classification-eyebrow">Classificacoes por segmento</div>
+          <h1 class="classification-title">Podio das filiais</h1>
+          <p class="classification-copy">Tela focada em verificar rapidamente a classificacao das filiais dentro de cada segmento, mantendo a leitura por Ouro, Prata, Bronze e Nao classificadas.</p>
+          <div class="pill-group">
+            <span class="pill active">Todos</span>
+            <span class="pill">🚛 Caminhoes</span>
+            <span class="pill">🚌 Onibus</span>
+            <span class="pill">🚐 Vans</span>
+          </div>
+        </div>
+        <aside class="classification-hero-side">
+          <div class="classification-hero-card">
+            <span>Faixas vigentes</span>
+            <strong>Ouro ≥ 86 pts</strong>
+            <small>Prata ≥ 76 pts · Bronze ≥ 66 pts</small>
+          </div>
+          <div class="classification-hero-card muted">
+            <span>Leitura da tela</span>
+            <strong>Foco em ranking por segmento</strong>
+            <small>O podio se mantém como elemento principal</small>
+          </div>
+        </aside>
+      </section>
+
+      <section class="classification-summary grid-3">
+        <article class="segment-card panel">
+          <div class="segment-card-top">
+            <div>
+              <div class="segment-title">🚛 Caminhoes</div>
+              <div class="segment-subtitle">17 filiais avaliadas</div>
+            </div>
+            <div class="segment-total">17</div>
+          </div>
+          <div class="segment-stats">
+            <div><span class="badge badge-gold">Ouro</span><strong>3</strong></div>
+            <div><span class="badge badge-silver">Prata</span><strong>4</strong></div>
+            <div><span class="badge badge-bronze">Bronze</span><strong>5</strong></div>
+            <div><span class="badge badge-gray">Sem Class.</span><strong>5</strong></div>
+          </div>
+        </article>
+
+        <article class="segment-card panel">
+          <div class="segment-card-top">
+            <div>
+              <div class="segment-title">🚌 Onibus</div>
+              <div class="segment-subtitle">8 filiais avaliadas</div>
+            </div>
+            <div class="segment-total">8</div>
+          </div>
+          <div class="segment-stats">
+            <div><span class="badge badge-gold">Ouro</span><strong>1</strong></div>
+            <div><span class="badge badge-silver">Prata</span><strong>2</strong></div>
+            <div><span class="badge badge-bronze">Bronze</span><strong>2</strong></div>
+            <div><span class="badge badge-gray">Sem Class.</span><strong>3</strong></div>
+          </div>
+        </article>
+
+        <article class="segment-card panel">
+          <div class="segment-card-top">
+            <div>
+              <div class="segment-title">🚐 Vans</div>
+              <div class="segment-subtitle">10 filiais avaliadas</div>
+            </div>
+            <div class="segment-total">10</div>
+          </div>
+          <div class="segment-stats">
+            <div><span class="badge badge-gold">Ouro</span><strong>2</strong></div>
+            <div><span class="badge badge-silver">Prata</span><strong>1</strong></div>
+            <div><span class="badge badge-bronze">Bronze</span><strong>3</strong></div>
+            <div><span class="badge badge-gray">Sem Class.</span><strong>4</strong></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel classification-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">🚛 Caminhoes</h2>
+            <div class="panel-subtitle">Podio principal por pontuacao do segmento</div>
+          </div>
+          <div class="classification-header-meta">
+            <span class="classification-meta-chip classification-meta-chip-gold">3 Ouro</span>
+            <span class="classification-meta-chip classification-meta-chip-silver">4 Prata</span>
+            <span class="classification-meta-chip classification-meta-chip-bronze">5 Bronze</span>
+            <span class="classification-meta-chip">5 Fora da classificacao</span>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="podium-grid refined-podium-grid">
+            <article class="podium-column podium-column-gold">
+              <div class="podium-head">
+                <div class="filter-label">Ouro</div>
+                <span class="badge badge-gold">Ouro</span>
+                <div class="panel-subtitle">3 filiais</div>
+              </div>
+              <div class="podium-step">Ouro</div>
+              <div class="podium-list">
+                <div class="podium-filial podium-filial-highlight"><span>1º</span><span>Erechim</span><strong>94 pts</strong></div>
+                <div class="podium-filial"><span>2º</span><span>Cascavel</span><strong>91 pts</strong></div>
+                <div class="podium-filial"><span>3º</span><span>Icasa</span><strong>88 pts</strong></div>
+              </div>
+            </article>
+
+            <article class="podium-column podium-column-silver">
+              <div class="podium-head">
+                <div class="filter-label">Prata</div>
+                <span class="badge badge-silver">Prata</span>
+                <div class="panel-subtitle">4 filiais</div>
+              </div>
+              <div class="podium-step">Prata</div>
+              <div class="podium-list">
+                <div class="podium-filial"><span>1º</span><span>Assis</span><strong>82 pts</strong></div>
+                <div class="podium-filial"><span>2º</span><span>Aracatuba</span><strong>80 pts</strong></div>
+                <div class="podium-filial"><span>3º</span><span>Maringa</span><strong>78 pts</strong></div>
+                <div class="podium-filial"><span>4º</span><span>Paranavai</span><strong>76 pts</strong></div>
+              </div>
+            </article>
+
+            <article class="podium-column podium-column-bronze">
+              <div class="podium-head">
+                <div class="filter-label">Bronze</div>
+                <span class="badge badge-bronze">Bronze</span>
+                <div class="panel-subtitle">5 filiais</div>
+              </div>
+              <div class="podium-step">Bronze</div>
+              <div class="podium-list">
+                <div class="podium-filial"><span>1º</span><span>Cambe</span><strong>74 pts</strong></div>
+                <div class="podium-filial"><span>2º</span><span>Guarapuava</span><strong>72 pts</strong></div>
+                <div class="podium-filial"><span>3º</span><span>Itajai</span><strong>70 pts</strong></div>
+                <div class="podium-filial"><span>4º</span><span>Itumbiara</span><strong>69 pts</strong></div>
+                <div class="podium-filial"><span>5º</span><span>Ourinhos</span><strong>66 pts</strong></div>
+              </div>
+            </article>
+
+            <article class="podium-column podium-column-neutral">
+              <div class="podium-head">
+                <div class="filter-label">Sem classificacao</div>
+                <span class="badge badge-gray">Nao classificadas</span>
+                <div class="panel-subtitle">5 filiais</div>
+              </div>
+              <div class="podium-step">Sem classificacao</div>
+              <div class="podium-list">
+                <div class="podium-filial"><span>1º</span><span>Videira</span><strong>58 pts</strong></div>
+                <div class="podium-filial"><span>2º</span><span>Catalão</span><strong>54 pts</strong></div>
+                <div class="podium-filial"><span>3º</span><span>Sao Miguel do Oeste</span><strong>51 pts</strong></div>
+                <div class="podium-filial"><span>4º</span><span>Uberlandia</span><strong>49 pts</strong></div>
+                <div class="podium-filial"><span>5º</span><span>Vitorino</span><strong>44 pts</strong></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+  "name": "Hub da Qualidade",
+  "version": "1.0.0",
+  "purpose": "Referencia de design operacional para o portal SPA Hub da Qualidade.",
+  "principles": [
+    "Interface operacional, compacta e de leitura rapida.",
+    "Preservar rotas, store, navegacao e comportamento existentes.",
+    "Evitar efeitos decorativos sem funcao; animacoes devem reforcar feedback e descoberta.",
+    "Priorizar contraste, hierarquia visual e densidade adequada para muitas filiais e indicadores.",
+    "Nao usar cards dentro de cards; paineis podem agrupar secoes, cards apenas itens repetidos ou modais."
+  ],
+  "brand": {
+    "shortName": "HQ",
+    "productName": "Hub da Qualidade",
+    "tone": "profissional, claro, operacional e direto",
+    "logo": {
+      "shape": "rounded-square",
+      "text": "HQ",
+      "background": "#3b82f6",
+      "foreground": "#ffffff",
+      "radius": "8px",
+      "size": "36px"
+    }
+  },
+  "colors": {
+    "surface": {
+      "page": "#f1f5f9",
+      "panel": "#ffffff",
+      "panelAlt": "#f8fafc",
+      "hover": "#f1f5f9",
+      "border": "#e2e8f0",
+      "borderStrong": "#cbd5e1"
+    },
+    "text": {
+      "primary": "#0f172a",
+      "heading": "#1e293b",
+      "body": "#334155",
+      "muted": "#64748b",
+      "faint": "#94a3b8",
+      "inverse": "#ffffff"
+    },
+    "action": {
+      "primary": "#3b82f6",
+      "primaryHover": "#2563eb",
+      "primarySoft": "#eff6ff",
+      "primarySoftHover": "#dbeafe"
+    },
+    "status": {
+      "success": "#10b981",
+      "successSoft": "#ecfdf5",
+      "successBorder": "#a7f3d0",
+      "warning": "#f59e0b",
+      "warningSoft": "#fffbeb",
+      "warningBorder": "#fcd34d",
+      "danger": "#ef4444",
+      "dangerSoft": "#fee2e2",
+      "dangerBorder": "#fecaca",
+      "critical": "#991b1b",
+      "criticalText": "#fca5a5",
+      "neutral": "#64748b",
+      "neutralSoft": "#f1f5f9"
+    },
+    "matrixBands": {
+      "faixa1": { "background": "#edfdf3", "border": "#80e3aa", "text": "#166534" },
+      "faixa2": { "background": "#fffbe6", "border": "#facc15", "text": "#854d0e" },
+      "faixa3": { "background": "#fff6eb", "border": "#fb923c", "text": "#9a3412" },
+      "faixa4": { "background": "#fff1f2", "border": "#fb7185", "text": "#9f1239" },
+      "faixa5": { "background": "#fee2e2", "border": "#ef4444", "text": "#991b1b" },
+      "empty": { "background": "#f8fafc", "border": "#e2e8f0", "text": "#94a3b8" }
+    }
+  },
+  "typography": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "scale": {
+      "navTitle": "1.08rem",
+      "navItem": "0.9rem",
+      "panelTitle": "1rem",
+      "panelSubtitle": "0.76rem",
+      "kpiLabel": "0.85rem",
+      "kpiValue": "2.2rem",
+      "body": "0.9rem",
+      "tableHeader": "0.75rem",
+      "tableCell": "0.9rem",
+      "matrixCell": "0.76rem",
+      "modalTitle": "1.1rem",
+      "modalHeroValue": "2.5rem",
+      "modalHeroPoints": "1.5rem"
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "heavy": 800
+    },
+    "letterSpacing": {
+      "normal": "0",
+      "label": "0.05em",
+      "section": "0.08em"
+    }
+  },
+  "layout": {
+    "shell": {
+      "navbarHeight": "64px",
+      "contentPaddingDesktop": "32px 24px",
+      "contentPaddingMobile": "14px",
+      "maxContentWidth": "1600px",
+      "pageGap": "24px"
+    },
+    "radius": {
+      "small": "6px",
+      "medium": "8px",
+      "large": "12px",
+      "modal": "16px"
+    },
+    "shadow": {
+      "panel": "0 1px 3px rgba(15, 23, 42, 0.05)",
+      "hover": "0 12px 28px rgba(15, 23, 42, 0.08)",
+      "modal": "0 20px 25px -5px rgba(15, 23, 42, 0.16), 0 10px 10px -5px rgba(15, 23, 42, 0.08)"
+    },
+    "animation": {
+      "fast": "0.16s ease",
+      "normal": "0.24s ease",
+      "hoverLift": "translateY(-2px)",
+      "modalEnter": "fade + translateY(10px to 0)"
+    }
+  },
+  "navigation": {
+    "style": "barra superior clara, fixa e compacta",
+    "structure": {
+      "left": "logo HQ + nome da empresa",
+      "center": "rotas principais centralizadas",
+      "right": "alertas, tema e menu mobile"
+    },
+    "items": [
+      { "label": "Dashboard", "route": "#/", "icon": "chart" },
+      { "label": "Desempenho", "type": "dropdown", "icon": "bar-chart" },
+      { "label": "Qualidade", "type": "dropdown", "icon": "check" },
+      { "label": "Gestao", "type": "dropdown", "icon": "note" },
+      { "label": "Operacional", "type": "dropdown", "icon": "users" }
+    ],
+    "states": {
+      "default": { "background": "transparent", "text": "#64748b" },
+      "hover": { "background": "#f8fafc", "text": "#3b82f6" },
+      "active": { "background": "#f1f5f9", "text": "#3b82f6" }
+    }
+  },
+  "components": {
+    "panel": {
+      "background": "#ffffff",
+      "border": "1px solid #e2e8f0",
+      "radius": "12px",
+      "shadow": "panel",
+      "headerPadding": "16px 24px"
+    },
+    "kpiCard": {
+      "height": "min 114px",
+      "padding": "24px",
+      "radius": "12px",
+      "layout": "label + value/trend + subtitle on left, icon tile on right",
+      "iconTile": {
+        "size": "48px",
+        "radius": "10px",
+        "background": "#f1f5f9",
+        "fontSize": "1.5rem"
+      },
+      "variants": {
+        "default": { "background": "#ffffff", "border": "#e2e8f0" },
+        "alert": { "background": "#fff1f2", "border": "#fecaca", "text": "#dc2626" }
+      }
+    },
+    "alertItem": {
+      "layout": "item clicavel com borda lateral de severidade",
+      "padding": "16px",
+      "radius": "8px",
+      "hover": "translateY(-2px) + shadow",
+      "severityBorders": {
+        "critico": "#ef4444",
+        "atencao": "#f59e0b",
+        "informativo": "#3b82f6"
+      }
+    },
+    "quickAction": {
+      "layout": "grid 2 colunas",
+      "background": "#eff6ff",
+      "hoverBackground": "#dbeafe",
+      "text": "#3b82f6",
+      "padding": "12px",
+      "radius": "10px",
+      "minHeight": "46px"
+    },
+    "progressBar": {
+      "track": "#e2e8f0",
+      "fill": "#3b82f6",
+      "height": "8px",
+      "radius": "999px"
+    },
+    "matrixCell": {
+      "density": "compacta",
+      "minWidth": "86px",
+      "maxWidth": "96px",
+      "padding": "4px",
+      "cardMinHeight": "38px",
+      "cardRadius": "6px",
+      "hover": "sombra leve sem mudar tamanho",
+      "selected": "outline #38bdf8"
+    },
+    "matrixModal": {
+      "maxWidth": "680px",
+      "radius": "16px",
+      "headerPadding": "20px 24px",
+      "bodyPadding": "24px",
+      "footerPadding": "16px 24px",
+      "hero": {
+        "minHeight": "126px",
+        "padding": "24px",
+        "radius": "12px",
+        "layout": "valor grande, pontos a direita, tag de alerta integrada",
+        "critical": "#991b1b",
+        "warning": "#f59e0b",
+        "success": "#10b981",
+        "neutral": "#64748b"
+      },
+      "detailsGrid": {
+        "columns": 2,
+        "gap": "20px",
+        "items": ["Evolucao", "Calculo", "Regra", "Onde"]
+      },
+      "footerActions": ["Filial", "Indicador", "+ Plano"]
+    },
+    "buttons": {
+      "primary": {
+        "background": "#3b82f6",
+        "hover": "#2563eb",
+        "text": "#ffffff",
+        "radius": "8px",
+        "padding": "10px 20px"
+      },
+      "secondary": {
+        "background": "#ffffff",
+        "hover": "#f1f5f9",
+        "border": "#e2e8f0",
+        "text": "#1e293b",
+        "radius": "8px"
+      }
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "sections": [
+        "KPI cards",
+        "Alertas Recentes",
+        "Acoes Rapidas",
+        "Anotacoes",
+        "Visao Geral por Filial"
+      ],
+      "requirements": [
+        "Atalhos devem continuar usando hash routes existentes.",
+        "Campo de anotacoes deve continuar salvando em Store config dashboardObs.",
+        "Tabela deve preservar link para filial."
+      ]
+    },
+    "matriz": {
+      "requirements": [
+        "Preservar densidade para visualizar muitas filiais na mesma linha.",
+        "Destacar somente linha, coluna e celula ativa no hover.",
+        "Popup deve abrir ao clicar na celula e preservar acoes Filial, Indicador e + Plano.",
+        "Faixas devem ser legiveis e compactas abaixo do nome do indicador."
+      ]
+    },
+    "indicadores": {
+      "requirements": [
+        "Manter filtros e edicao de faixas.",
+        "Exibir unidade/percentual com clareza.",
+        "Alerta de valor suspeito deve ser visual, nao bloqueante."
+      ]
+    },
+    "filiais": {
+      "requirements": [
+        "Listas e formularios devem seguir padrao de panel, tabela e botoes.",
+        "Salvar nao deve fechar modal automaticamente quando o fluxo exigir revisao."
+      ]
+    },
+    "configuracoes": {
+      "requirements": [
+        "Filtros por contexto devem ser visiveis.",
+        "Faixas devem usar labels compactos e cores consistentes com matriz."
+      ]
+    }
+  },
+  "accessibility": {
+    "contrast": "usar texto #0f172a ou #1e293b em superficies claras; evitar texto claro sobre fundos pastel",
+    "focus": "inputs e botoes devem ter outline ou box-shadow azul suave",
+    "motion": "animacoes curtas, sem deslocamentos grandes",
+    "density": "tabelas devem permanecer legiveis sem aumentar demais a altura das linhas"
+  },
+  "doNotChange": [
+    "Nao alterar arquitetura SPA.",
+    "Nao trocar rotas existentes.",
+    "Nao renomear IDs usados por JS.",
+    "Nao mudar chaves do Store.",
+    "Nao introduzir framework, build ou npm.",
+    "Nao alterar SCHEMA_VERSION sem mudanca de seed data."
+  ]
+}

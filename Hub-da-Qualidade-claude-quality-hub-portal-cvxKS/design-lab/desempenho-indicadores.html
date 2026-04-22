@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indicadores - Design Lab</title>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="lab-nav">
+      <div class="lab-brand"><div class="lab-logo">HQ</div><div class="lab-title">Gestao</div></div>
+      <nav class="lab-nav-links">
+        <a class="lab-nav-link" href="dashboard.html">📊 Dashboard</a>
+        <a class="lab-nav-link active" href="desempenho-indicadores.html">📈 Desempenho</a>
+        <a class="lab-nav-link" href="#">✅ Qualidade</a>
+        <a class="lab-nav-link" href="#">📝 Gestao</a>
+        <a class="lab-nav-link" href="#">👥 Operacional</a>
+      </nav>
+      <div class="lab-nav-actions">
+        <button class="nav-action-btn" type="button" aria-label="Notificacoes">🔔</button>
+        <button class="nav-action-btn" type="button" aria-label="Tema">🌙</button>
+      </div>
+    </header>
+
+    <main class="lab-page stack">
+      <div class="lab-note">
+        <strong>Indicadores isolado.</strong>
+        Inclui lista lateral, filtros, indicador selecionado, tabela de faixas, situacao por filial e o modal de edicao.
+      </div>
+
+      <section class="page-context page-context-compact indicators-context">
+        <div>
+          <div class="page-context-label">Desempenho &gt; Indicadores</div>
+          <h1 class="page-context-title">Leitura tecnica do indicador e configuracao de faixas</h1>
+          <div class="page-context-text">Esta tela prioriza consulta rapida da regra, limites de pontuacao, contexto operacional e configuracao do indicador selecionado.</div>
+        </div>
+        <div class="page-context-side">
+          <div class="context-mini-card">
+            <span class="context-mini-label">Indicador selecionado</span>
+            <strong>S24H · Aceite de Atendimento</strong>
+            <span>Meta 93 % · Revisao Mar/2026</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="two-pane indicators-layout">
+        <aside class="stack indicators-sidebar" style="gap:12px;">
+          <div class="panel filter-panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Indicadores</h2>
+                <div class="panel-subtitle">Filtre por contexto e selecione o indicador para analise</div>
+              </div>
+            </div>
+            <div class="panel-body stack" style="gap:14px;">
+              <div class="filter-group-block">
+                <div class="filter-group-title">Segmento</div>
+                <div class="pill-group"><span class="pill active">Todos</span><span class="pill">Caminhoes</span><span class="pill">Onibus</span><span class="pill">Vans</span></div>
+              </div>
+              <div class="filter-group-block">
+                <div class="filter-group-title">Setor</div>
+                <div class="pill-group"><span class="pill active">Todos</span><span class="pill">Vendas</span><span class="pill">Pos-vendas</span></div>
+              </div>
+              <div class="filter-field">
+                <label class="filter-label">Filial</label>
+                <select class="control">
+                  <option>Todas as filiais</option>
+                  <option>Cascavel</option>
+                  <option>Erechim</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="indicator-list">
+            <article class="list-card indicator-item active">
+              <div class="indicator-item-top">
+                <div><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Vendas</span></div>
+                <span class="indicator-state state-good">Em meta</span>
+              </div>
+              <div class="list-title">Indice de Aceite de Atendimento - S24H</div>
+              <div class="list-meta">Meta 93 % · Peso 1 · Atualizacao Mar/2026</div>
+              <div class="indicator-item-footer">
+                <span>Unidade %</span>
+                <span>Periodicidade mensal</span>
+              </div>
+            </article>
+
+            <article class="list-card indicator-item">
+              <div class="indicator-item-top">
+                <div><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Pos-vendas</span></div>
+                <span class="indicator-state state-warning">Atencao</span>
+              </div>
+              <div class="list-title">Indice de Resolucao na Estrada - S24H</div>
+              <div class="list-meta">Meta 93 % · Peso 1 · Atualizacao Mar/2026</div>
+              <div class="indicator-item-footer">
+                <span>Unidade %</span>
+                <span>Periodicidade mensal</span>
+              </div>
+            </article>
+
+            <article class="list-card indicator-item">
+              <div class="indicator-item-top">
+                <div><span class="badge badge-blue">Caminhoes</span> <span class="badge badge-gray">Vendas</span></div>
+                <span class="indicator-state state-danger">Critico</span>
+              </div>
+              <div class="list-title">Acordo de Metas de Treinamento - Vendas</div>
+              <div class="list-meta">Meta 100 % · Peso 1 · Atualizacao Mar/2026</div>
+              <div class="indicator-item-footer">
+                <span>Unidade %</span>
+                <span>Periodicidade mensal</span>
+              </div>
+            </article>
+          </div>
+        </aside>
+
+        <section class="stack">
+          <article class="panel indicator-hero-panel">
+            <div class="panel-header indicator-hero-header">
+              <div class="indicator-hero-main">
+                <div class="indicator-hero-badges">
+                  <span class="badge badge-blue">Caminhoes</span>
+                  <span class="badge badge-gray">Vendas</span>
+                  <span class="badge badge-gray">Real</span>
+                  <span class="indicator-state state-good">Em meta</span>
+                </div>
+                <h1 class="indicator-hero-title">Indice de Aceite de Atendimento - S24H</h1>
+                <div class="indicator-hero-subtitle">Indicador mensal de aceite do atendimento dentro do padrao S24H, com leitura por filial e classificacao por faixas de pontuacao.</div>
+                <div class="indicator-specs">
+                  <span class="indicator-spec"><strong>Meta</strong><em>93 %</em></span>
+                  <span class="indicator-spec"><strong>Peso</strong><em>1</em></span>
+                  <span class="indicator-spec"><strong>Unidade</strong><em>%</em></span>
+                  <span class="indicator-spec"><strong>Periodicidade</strong><em>Mensal</em></span>
+                </div>
+              </div>
+              <div class="indicator-hero-actions">
+                <div class="indicator-hero-side-card">
+                  <span class="indicator-side-label">Contexto atual</span>
+                  <strong>17 filiais monitoradas</strong>
+                  <span>Ultima revisao de faixas em Mar/2026</span>
+                </div>
+                <button class="btn btn-primary">Editar indicador</button>
+              </div>
+            </div>
+            <div class="panel-body indicator-facts-grid">
+              <div class="detail-item detail-item-strong">
+                <h4>Regra</h4>
+                <p>Mede o aceite do atendimento dentro do padrao S24H por filial.</p>
+              </div>
+              <div class="detail-item detail-item-strong">
+                <h4>Calculo</h4>
+                <p>Atendimentos aceitos dentro do SLA dividido pelo total de atendimentos elegiveis.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Onde acompanhar</h4>
+                <p>Portal de Atendimento Volvo</p>
+              </div>
+              <div class="detail-item">
+                <h4>Responsavel</h4>
+                <p>Gestor de Qualidade / Pos-vendas</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Faixas de Resultado</h2>
+                <div class="panel-subtitle">Leitura tecnica da pontuacao. A ultima faixa funciona como fallback abaixo do limite anterior.</div>
+              </div>
+              <div class="severity-legend">
+                <span class="severity-dot severity-dot-good"></span><span>Meta</span>
+                <span class="severity-dot severity-dot-warn"></span><span>Intermediarias</span>
+                <span class="severity-dot severity-dot-danger"></span><span>Baixo desempenho</span>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="faixa-ruler">
+                <div class="faixa-ruler-item faixa-1 active">
+                  <div class="faixa-ruler-head">
+                    <strong>F1 · Meta</strong>
+                    <span>8 pts</span>
+                  </div>
+                  <div class="faixa-ruler-value">&gt;= 93 %</div>
+                  <div class="faixa-ruler-note">Faixa alvo de pontuacao maxima</div>
+                </div>
+                <div class="faixa-ruler-item faixa-2">
+                  <div class="faixa-ruler-head">
+                    <strong>F2</strong>
+                    <span>6 pts</span>
+                  </div>
+                  <div class="faixa-ruler-value">&gt;= 88 %</div>
+                  <div class="faixa-ruler-note">Desvio leve em relacao a meta</div>
+                </div>
+                <div class="faixa-ruler-item faixa-3">
+                  <div class="faixa-ruler-head">
+                    <strong>F3</strong>
+                    <span>4 pts</span>
+                  </div>
+                  <div class="faixa-ruler-value">&gt;= 83 %</div>
+                  <div class="faixa-ruler-note">Resultado em observacao</div>
+                </div>
+                <div class="faixa-ruler-item faixa-4">
+                  <div class="faixa-ruler-head">
+                    <strong>F4</strong>
+                    <span>2 pts</span>
+                  </div>
+                  <div class="faixa-ruler-value">&gt;= 78 %</div>
+                  <div class="faixa-ruler-note">Abaixo do patamar esperado</div>
+                </div>
+                <div class="faixa-ruler-item faixa-5">
+                  <div class="faixa-ruler-head">
+                    <strong>F5 · Nao pontua</strong>
+                    <span>0 pts</span>
+                  </div>
+                  <div class="faixa-ruler-value">Abaixo de 78 %</div>
+                  <div class="faixa-ruler-note">Necessita tratativa prioritaria</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Situacao por Filial</h2>
+                <div class="panel-subtitle">Consulta por unidade para abrir o detalhe da filial a partir do resultado atual do indicador.</div>
+              </div>
+              <span class="table-section-meta">17 filiais no contexto</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Filial</th><th>Resultado</th><th>Pontos</th><th>Faixa</th><th>Evolucao</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="filial-cell">
+                        <strong>Assis</strong>
+                        <span>Resultado atual no filtro mensal</span>
+                      </div>
+                    </td>
+                    <td><strong>92</strong> %</td>
+                    <td>6</td>
+                    <td><span class="badge badge-yellow">F2</span></td>
+                    <td><span class="evolution-chip up">↑ +1,2</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="filial-cell">
+                        <strong>Cascavel</strong>
+                        <span>Resultado atual no filtro mensal</span>
+                      </div>
+                    </td>
+                    <td><strong>100</strong> %</td>
+                    <td>8</td>
+                    <td><span class="badge badge-green">F1</span></td>
+                    <td><span class="evolution-chip neutral">→</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="filial-cell">
+                        <strong>Itajai</strong>
+                        <span>Resultado atual no filtro mensal</span>
+                      </div>
+                    </td>
+                    <td><strong>87</strong> %</td>
+                    <td>4</td>
+                    <td><span class="badge badge-yellow">F3</span></td>
+                    <td><span class="evolution-chip down">↓ -2,1</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="modal-demo modal-tech">
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title">Editar Indicador</h2>
+                <div class="panel-subtitle">Configuracao tecnica do indicador, contexto e faixas de pontuacao.</div>
+              </div>
+              <button class="btn btn-ghost" type="button">✕</button>
+            </div>
+            <div class="modal-body stack" style="gap:16px;">
+              <div class="modal-tech-summary">
+                <span class="badge badge-blue">Caminhoes</span>
+                <span class="badge badge-gray">Vendas</span>
+                <span class="badge badge-gray">Mensal</span>
+                <span class="indicator-state state-good">Indicador ativo</span>
+              </div>
+
+              <div class="grid-2">
+                <label class="filter-field" style="grid-column:1/-1;">
+                  <span class="filter-label">Nome</span>
+                  <input class="control" value="Indice de Aceite de Atendimento - S24H">
+                </label>
+                <label class="filter-field">
+                  <span class="filter-label">Segmento</span>
+                  <select class="control"><option>Caminhoes</option></select>
+                </label>
+                <label class="filter-field">
+                  <span class="filter-label">Setor</span>
+                  <select class="control"><option>Vendas</option></select>
+                </label>
+                <label class="filter-field">
+                  <span class="filter-label">Unidade</span>
+                  <input class="control" value="%">
+                </label>
+                <label class="filter-field">
+                  <span class="filter-label">Percentual?</span>
+                  <select class="control"><option>Sim - interpretar como %</option></select>
+                </label>
+              </div>
+
+              <div class="panel modal-inner-panel" style="box-shadow:none;">
+                <div class="panel-header">
+                  <div>
+                    <h3 class="panel-title">Faixas de Resultado</h3>
+                    <div class="panel-subtitle">Ordem tecnica de leitura. A faixa final cobre os resultados abaixo do ultimo limite valido.</div>
+                  </div>
+                  <button class="btn btn-secondary">+ Faixa</button>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>Rotulo</th><th>Indice (&gt;=)</th><th>Pontuacao</th><th>Status</th><th></th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Meta</strong></td><td>93</td><td>8</td><td><span class="indicator-state state-good">Principal</span></td><td><a class="link" href="#">Excluir</a></td></tr>
+                      <tr><td>F2</td><td>88</td><td>6</td><td><span class="indicator-state state-warning">Intermediaria</span></td><td><a class="link" href="#">Excluir</a></td></tr>
+                      <tr><td>Nao pontua</td><td> </td><td>0</td><td><span class="indicator-state state-danger">Fallback</span></td><td><a class="link" href="#">Excluir</a></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-secondary">Cancelar</button>
+              <button class="btn btn-primary">Salvar</button>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

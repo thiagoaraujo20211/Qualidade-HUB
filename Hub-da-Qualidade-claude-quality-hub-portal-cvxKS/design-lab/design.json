@@ -1,0 +1,235 @@
+{
+  "name": "Hub da Qualidade - Design Lab",
+  "version": "1.1.0",
+  "purpose": "Guia de refinamento visual para maquetes HTML estaticas do Hub da Qualidade, antes de aplicar no portal real.",
+  "workingMode": {
+    "scope": "Trabalhar somente nos arquivos da pasta design-lab.",
+    "outputExpected": "HTML/CSS prontos para substituir os arquivos do design-lab.",
+    "doFirst": "Analisar visualmente shared.css e o HTML da tela enviada antes de propor alteracoes.",
+    "doNotDo": [
+      "Nao mexer no projeto real.",
+      "Nao propor framework, React, Vue, Tailwind, npm ou build.",
+      "Nao remover conteudo, filtros, botoes, tabelas, popups ou estados representados.",
+      "Nao transformar as telas em landing page.",
+      "Nao aumentar demais a interface; o portal precisa continuar operacional e denso."
+    ]
+  },
+  "files": {
+    "sharedStyles": "design-lab/shared.css",
+    "tokens": "design-lab/design.json",
+    "screens": [
+      {
+        "file": "design-lab/dashboard.html",
+        "label": "Dashboard",
+        "priority": 1,
+        "mustPreserve": [
+          "Menu superior",
+          "KPI cards",
+          "Alertas recentes",
+          "Acoes rapidas",
+          "Anotacoes",
+          "Tabela por filial"
+        ]
+      },
+      {
+        "file": "design-lab/desempenho-indicadores.html",
+        "label": "Desempenho > Indicadores",
+        "priority": 2,
+        "mustPreserve": [
+          "Lista lateral",
+          "Filtros por segmento, setor e filial",
+          "Detalhe do indicador selecionado",
+          "Tabela de faixas",
+          "Situacao por filial",
+          "Modal de edicao do indicador"
+        ]
+      },
+      {
+        "file": "design-lab/desempenho-filiais.html",
+        "label": "Desempenho > Filiais",
+        "priority": 3,
+        "mustPreserve": [
+          "Lista de filiais",
+          "Cards de filial",
+          "Filtros de busca e status",
+          "Detalhe de filial",
+          "KPIs da filial",
+          "Tabela de indicadores da filial",
+          "Contatos",
+          "Alertas ativos"
+        ]
+      },
+      {
+        "file": "design-lab/matriz-geral.html",
+        "label": "Matriz Geral",
+        "priority": 4,
+        "mustPreserve": [
+          "Filtros por segmento e setor",
+          "Botao Exportar CSV",
+          "Matriz compacta",
+          "Muitas filiais visiveis na horizontal",
+          "Faixas abaixo do nome do indicador",
+          "Estados de celula: sucesso, atencao, critico, vazio",
+          "Destaque de celula/linha/coluna",
+          "Popup de detalhe do indicador",
+          "Acoes Filial, Indicador e + Plano no popup"
+        ]
+      },
+      {
+        "file": "design-lab/classificacoes.html",
+        "label": "Classificacoes",
+        "priority": 5,
+        "mustPreserve": [
+          "Filtros por segmento",
+          "Resumo por segmento",
+          "Podio por Ouro, Prata, Bronze e Nao classificados",
+          "Lista de filiais dentro de cada grupo",
+          "Pontuacao de cada filial"
+        ]
+      }
+    ]
+  },
+  "designDirection": {
+    "style": "SaaS operacional claro, profissional, compacto e legivel.",
+    "brandTone": "confiavel, objetivo, moderno, sem excesso decorativo.",
+    "visualDensity": "alta densidade controlada; a matriz precisa mostrar muitas filiais sem perder leitura.",
+    "avoid": [
+      "Paleta dominada por roxo",
+      "Bege/creme/tan",
+      "Marrom/laranja/espresso como tema principal",
+      "Azul escuro/slate pesado como tema dominante",
+      "Gradientes chamativos",
+      "Bolas decorativas, blobs, bokeh ou orbs",
+      "Cards dentro de cards sem necessidade",
+      "Fontes gigantes que reduzem a area util"
+    ]
+  },
+  "colors": {
+    "surface": {
+      "page": "#f1f5f9",
+      "panel": "#ffffff",
+      "panelAlt": "#f8fafc",
+      "hover": "#f1f5f9",
+      "border": "#e2e8f0",
+      "borderStrong": "#cbd5e1"
+    },
+    "text": {
+      "primary": "#0f172a",
+      "heading": "#1e293b",
+      "body": "#334155",
+      "muted": "#64748b",
+      "faint": "#94a3b8",
+      "inverse": "#ffffff"
+    },
+    "action": {
+      "primary": "#3b82f6",
+      "primaryHover": "#2563eb",
+      "primarySoft": "#eff6ff",
+      "primarySoftHover": "#dbeafe"
+    },
+    "status": {
+      "success": "#10b981",
+      "successSoft": "#ecfdf5",
+      "warning": "#f59e0b",
+      "warningSoft": "#fffbeb",
+      "danger": "#ef4444",
+      "dangerSoft": "#fee2e2",
+      "critical": "#991b1b",
+      "criticalText": "#fca5a5",
+      "neutral": "#64748b",
+      "neutralSoft": "#f1f5f9"
+    },
+    "matrixBands": {
+      "faixa1": { "background": "#edfdf3", "border": "#80e3aa", "text": "#166534" },
+      "faixa2": { "background": "#fffbe6", "border": "#facc15", "text": "#854d0e" },
+      "faixa3": { "background": "#fff6eb", "border": "#fb923c", "text": "#9a3412" },
+      "faixa4": { "background": "#fff1f2", "border": "#fb7185", "text": "#9f1239" },
+      "faixa5": { "background": "#fee2e2", "border": "#ef4444", "text": "#991b1b" },
+      "empty": { "background": "#f8fafc", "border": "#e2e8f0", "text": "#94a3b8" }
+    }
+  },
+  "typography": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "rules": [
+      "Nao escalar fonte por viewport width.",
+      "Letter spacing normal deve ser 0; usar letter spacing apenas em labels uppercase pequenos.",
+      "Titulos devem ser claros, mas nao exagerados.",
+      "Tabelas e matriz devem manter fontes compactas e legiveis."
+    ],
+    "scale": {
+      "navTitle": "1.08rem",
+      "navItem": "0.9rem",
+      "panelTitle": "1rem",
+      "panelSubtitle": "0.76rem",
+      "kpiLabel": "0.85rem",
+      "kpiValue": "2.2rem",
+      "body": "0.9rem",
+      "tableHeader": "0.75rem",
+      "tableCell": "0.9rem",
+      "matrixCell": "0.76rem",
+      "modalTitle": "1.1rem",
+      "modalHeroValue": "2.5rem",
+      "modalHeroPoints": "1.5rem"
+    }
+  },
+  "layout": {
+    "navbarHeight": "64px",
+    "maxContentWidth": "1600px",
+    "contentPaddingDesktop": "32px 24px",
+    "pageGap": "24px",
+    "radius": {
+      "small": "6px",
+      "medium": "8px",
+      "large": "12px",
+      "modal": "16px"
+    },
+    "shadow": {
+      "panel": "0 1px 3px rgba(15, 23, 42, 0.05)",
+      "hover": "0 12px 28px rgba(15, 23, 42, 0.08)",
+      "modal": "0 20px 25px -5px rgba(15, 23, 42, 0.16), 0 10px 10px -5px rgba(15, 23, 42, 0.08)"
+    }
+  },
+  "componentRules": {
+    "navbar": [
+      "Barra superior clara, fixa, 64px de altura.",
+      "Marca HQ a esquerda, navegacao central, alertas/tema a direita.",
+      "Itens ativos devem ter fundo suave e texto azul."
+    ],
+    "dashboard": [
+      "KPIs com icone a direita, valor grande, trend em pill.",
+      "Alertas com borda lateral por severidade e hover leve.",
+      "Acoes rapidas em grid 2 colunas.",
+      "Tabela por filial com barra de progresso."
+    ],
+    "indicators": [
+      "Layout de duas colunas: lista e detalhe.",
+      "Lista lateral precisa ser escaneavel.",
+      "Faixas precisam indicar limite, rotulo e pontos.",
+      "Modal de edicao deve continuar claro para alterar faixas."
+    ],
+    "branches": [
+      "Cards de filial devem mostrar nome, conta, status, segmentos e acoes.",
+      "Detalhe da filial deve priorizar pontos, alertas, indicadores e contatos."
+    ],
+    "matrix": [
+      "Nao aumentar muito celulas.",
+      "Manter primeira coluna de indicador legivel.",
+      "Faixas sob o indicador precisam ser compactas.",
+      "Cores de celula devem comunicar status sem dificultar leitura.",
+      "Popup deve ter hero de status, grade de detalhes e rodape com acoes."
+    ],
+    "classifications": [
+      "Podio deve agrupar por Ouro, Prata, Bronze e Nao classificados.",
+      "Mostrar quantidade e lista de filiais em cada grupo.",
+      "Evitar visual infantil; usar medalhas/podio com sobriedade."
+    ]
+  },
+  "handoffBackToRealProject": {
+    "afterDesignIsApproved": [
+      "Trazer arquivos refinados do design-lab de volta para o agente que mexe no projeto real.",
+      "Aplicar mudancas de forma cirurgica em style.css e nas paginas JS correspondentes.",
+      "Preservar IDs, rotas, Store e handlers existentes.",
+      "Validar sintaxe JS e testar fluxos principais."
+    ]
+  }
+}
